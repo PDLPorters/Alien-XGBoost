@@ -16,6 +16,9 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-latest]
         perl-version: ['5.40']
+        include:
+          - os: windows-latest
+            perl-version: '5.32'
     steps:
       - uses: actions/checkout@v4
       - name: Install system xgboost
